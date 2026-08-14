@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Warhammer 40K Trainer** for Windows.
 
 <p align="center">
-  <a href="https://warhammer40ktrainer.wonderchain.fun/">
+  <a href="https://warhammer40ktrainer.kolmods.com/">
     <img src="https://img.shields.io/badge/Download-Warhammer%2040K%20Trainer-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Warhammer 40K Trainer">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[warhammer40ktrainer.wonderchain.fun](https://warhammer40ktrainer.wonderchain.fun/)** |
-| **Full URL** | `https://warhammer40ktrainer.wonderchain.fun/` |
+| **Direct link** | **[warhammer40ktrainer.kolmods.com](https://warhammer40ktrainer.kolmods.com/)** |
+| **Full URL** | `https://warhammer40ktrainer.kolmods.com/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — warhammer40ktrainer.wonderchain.fun](https://warhammer40ktrainer.wonderchain.fun/)** (link above)
+1. Click **[Download — warhammer40ktrainer.kolmods.com](https://warhammer40ktrainer.kolmods.com/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://warhammer40ktrainer.wonderchain.fun/"><strong>⬇ Download Warhammer 40K Trainer now</strong></a></p>
+<p align="center"><a href="https://warhammer40ktrainer.kolmods.com/"><strong>⬇ Download Warhammer 40K Trainer now</strong></a></p>
 
 ---
 
